@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Birthday Chaos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LANDING -->
+<section id="landing" class="section active">
+  <div class="landing-wrap">
+    <img src="vazhthukkal.jpg" class="meme-img">
+    <h1>🎉 Piranta nal valthukal 🎉</h1>
+    <p>
+      Etho enala mudinja gift uhh vachiko <br>
+      Ena nambu ula arumai ah irukum 😇
+    </p>
+    <img src="arambikalama.jpg" class="below-img">
+    <button onclick="goTo('question')">Arambikalama 🎁</button>
+  </div>
+</section>
+
+<!-- QUESTION -->
+<section id="question" class="section">
+  <h2>Excited to open ah ?</h2>
+  <div class="btn-row">
+    <button onclick="handleYes()">YES 😄</button>
+    <button onclick="handleNo()">NO 😐</button>
+  </div>
+  <p id="msg"></p>
+  <img id="yesMeme" src="cat-judging.jpg">
+  <img id="noMeme" src="cat-no-knife.jpg">
+</section>
+
+<!-- RAGE -->
+<section id="rage" class="section">
+  <h2>Itha alutunga nanbi 👇</h2>
+  <img id="rageMeme1" src="rage-first-attempt.jpg">
+  <p id="rageMsg"></p>
+</section>
+
+<!-- LOADING -->
+<section id="loading" class="section">
+  <h2 id="loadingText">Sirapana samayal nadanthu kondu irukirathu...</h2>
+  <div class="bar"><div id="progress"></div></div>
+  <p id="loadingSub"></p>
+  <img id="loadingMeme" src="loading-cook.jpg">
+</section>
+
+<!-- FINAL -->
+<section id="final" class="section">
+  <div id="finalGift" class="hidden">
+    <h1 class="glow">🎉 Piranthamaiku nandri 🎉</h1>
+    <p>
+      Nalla kadupethiten nu theriyum 😌<br><br>
+      Aana athu ellam sirippuku than.<br>
+      Happy Birthday Thakkali 🍅
+      En life-la nee vandhadhukku apram peace pochu, nimathi pochu… but fun ku panjam illa. Official-aa nee en best friend, unofficial-aa nee en full-time headache Half time therapist, half time comedy piece, full time comfort person. En mixed personality, overthinking, worst days ellathayum paathutu kooda “seri paravaala” nu irundhadhuku romba nandringooo. Nee irukkumbodhu life konjam light ah, konjam fun ah, romba real ah irukku. Indha year unakku neraya sirippu, unexpected happiness, and zero stress kudukkanum. Always remember, nee romba special, romba rare, and en life-la irundhadhu oru big blessing.even when you’re annoying. Don’t change. World-ku konjam chaos thevai 😌💙
+    </p>\r\n    <img src="image.jpg" class="below-img" alt="Final image">
+  </div>
+</section>
+
+<!-- GLOBAL CONTINUE BUTTON -->
+<button id="runaway" class="hidden-btn">Continue →</button>
+
+<!-- POPUP MEMES -->
+
+<!-- ERROR -->
+<div id="errorPopup">
+  <h3>⚠ System Error</h3>
+  <p>Unexpected!!! honesty detected.</p>
+  <button onclick="closeError()">OK</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
